@@ -1,0 +1,35 @@
+{
+  "cms": {
+    "passed": true,
+    "checks": {
+      "author-login": true,
+      "reviewer-login": true,
+      "editor-login": true,
+      "scientificArticles-unverified-approval-denied": true,
+      "scientificArticles-author-approval-denied": true,
+      "medicalNews-unverified-approval-denied": true,
+      "medicalNews-author-approval-denied": true,
+      "scientificArticles-anonymous-detail-denied": true,
+      "scientificArticles-staff-detail": true,
+      "scientificArticles-anonymous-api-denied": true,
+      "scientificArticles-staff-preview-list": true,
+      "medicalNews-anonymous-detail-denied": true,
+      "medicalNews-staff-detail": true,
+      "medicalNews-anonymous-api-denied": true,
+      "medicalNews-staff-preview-list": true,
+      "staff-library-search": true,
+      "anonymous-library-denied": true,
+      "anonymous-preview-denied": true,
+      "scientificArticles-source-change-invalidates": true,
+      "scientificArticles-withdrawn-detail-denied": true,
+      "medicalNews-source-change-invalidates": true,
+      "medicalNews-withdrawn-detail-denied": true
+    },
+    "scope": "isolated synthetic PostgreSQL and loopback HTTP"
+  },
+  "productionBuild": "passed",
+  "sourceTests": "13 passed in 3 selected files",
+  "persianSearch": "3 tests included in source tests",
+  "status": "PARTIAL / NOT_QUALIFIED",
+  "independentAcceptance": "pending"
+}

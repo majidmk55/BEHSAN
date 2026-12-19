@@ -1,0 +1,26 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:3110:3000"
+    environment:
+      DATABASE_URL: ${BEHSAN_DATABASE_URL:?Set a PostgreSQL URL pointing to db}
+      PAYLOAD_SECRET: ${BEHSAN_PAYLOAD_SECRET:?Set a random runtime secret}
+    depends_on:
+      db:
+        condition: service_healthy
+  db:
+    image: postgres:17.12
+    environment:
+      POSTGRES_DB: behsan
+      POSTGRES_USER: behsan
+      POSTGRES_PASSWORD: ${BEHSAN_DB_PASSWORD:?Set a database password}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U behsan -d behsan"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:

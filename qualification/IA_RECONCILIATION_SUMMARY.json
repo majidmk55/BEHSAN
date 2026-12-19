@@ -1,0 +1,19 @@
+{
+  "source_sha256": "f1293345ab9c2fe95a4fcf5bf687043fa36eca0c1df2f2f001e6d88c160ce5d0",
+  "assessment_sha256": "0687d07a78fdb4c98877e8f804161b63d45a3e33b35425988be97e3b9414f5d3",
+  "nodes": 82,
+  "local_routes": 28,
+  "dispositions": {
+    "administrative_entity": 21,
+    "category": 3,
+    "content_collection": 6,
+    "deferred_phase_2": 9,
+    "duplicate": 25,
+    "internal_relationship": 10,
+    "pending_business_verification": 2,
+    "public_page": 2,
+    "submenu": 1,
+    "topic_hub": 3
+  },
+  "note": "Candidate crosswalk only. Competitor observations do not verify Behsan services or authorize publication."
+}

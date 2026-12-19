@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.next-*/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+media/
+qa-runtime/
+evidence/
+*.dump
+*.sqlite
+*.pem
+*.key

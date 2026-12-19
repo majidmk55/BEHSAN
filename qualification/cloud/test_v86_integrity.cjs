@@ -1,0 +1,19 @@
+const assert=require('node:assert/strict'),ts=require('typescript'),fs=require('fs'),vm=require('vm');
+const {test}=require('node:test');
+function load(name,deps={}){const exports={};const r=ts.transpileModule(fs.readFileSync(`src/utils/${name}.ts`,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022},reportDiagnostics:true});assert.equal(r.diagnostics.filter(x=>x.category===ts.DiagnosticCategory.Error).length,0);vm.runInNewContext(r.outputText,{exports,URL,URLSearchParams,console:{error(){}},require:n=>deps[n]});return exports;}
+const evidence=load('evidence-policy'), route=load('route-path'), tree=load('menu-tree');
+const catalog=load('library-catalog'), semantic=load('semantic-links',{'./evidence-policy':evidence,'./route-path':route}), visual=load('visual-policy'), index=load('content-index',{'./evidence-policy':evidence}), nav=load('navigation',{'./route-path':route,'./menu-tree':tree});
+const source={id:1,title:'Verified',sourceUrl:'https://example.org/evidence',evidenceStatus:'verified',retractionStatus:'active',correctionStatus:'none'};
+const doc={slug:'valid',title:'VISIBLE_SENTINEL',summary:'Synthetic text',reviewStatus:'approved',visibility:'preview',sources:[source],entities:[1]};
+test('catalog rejects missing source slots',()=>{assert.equal(catalog.isCatalogDisplayable({...doc,sources:Array(1)},evidence.isDisplayableEvidence),false);assert.equal(catalog.isCatalogDisplayable(doc,evidence.isDisplayableEvidence),true)});
+test('related links reject missing source slots',()=>{assert.equal(semantic.rankSemanticLinks([{collection:'scientificArticles',item:{...doc,sources:Array(1)}}],[1],'/').length,0);assert.equal(semantic.rankSemanticLinks([{collection:'scientificArticles',item:doc}],[1],'/').length,1)});
+test('related links use same slug constraints as catalog',()=>{for(const slug of ['_bad','-bad','a'.repeat(101)])assert.equal(semantic.rankSemanticLinks([{collection:'scientificArticles',item:{...doc,slug}}],[1],'/').length,0);assert.equal(semantic.rankSemanticLinks([{collection:'scientificArticles',item:{...doc,slug:'a'.repeat(100)}}],[1],'/').length,1)});
+test('legacy index excludes absent source slots',async()=>{const p={find:async q=>q.collection==='researchEvidence'?{docs:[source]}:{docs:[{...doc,sources:Array(1)}],hasNextPage:false}};assert.doesNotMatch(await index.renderApprovedContentIndex(p,'<main></main>','/learn/science/',1,{id:1,role:'reviewer',collection:'users'}),/VISIBLE_SENTINEL/)});
+test('diagram requires real edges, not missing edge slots',()=>{const rows=[{key:'a',label:'A'},{key:'b',label:'B'}];assert.equal(visual.validVisualRows('flowchart',rows,Array(1)),false);assert.equal(visual.validVisualRows('flowchart',rows,[{from:'a',to:'b'}]),true)});
+const html='<nav aria-label="منوی اصلی">STATIC_NAV</nav>';
+const navPayload=(items,hasNextPage=false)=>({find:async q=>q.collection==='navigationMenus'?{docs:q.where.and[0].placement.equals==='primary'?[{id:1}]:[]}:{docs:items,hasNextPage}});
+const item=(id,parent=null)=>({id,parent,label:'CMS_SENTINEL',routePath:'/service/'});
+test('truncated menu snapshot preserves static navigation',async()=>{assert.equal(await nav.renderPublishedPrimaryNavigation(navPayload([item(1)],true),html,'/'),html)});
+test('orphan and duplicate menu snapshots preserve static navigation',async()=>{for(const items of [[item(1),item(2,99)],[item(1),item(1)]])assert.equal(await nav.renderPublishedPrimaryNavigation(navPayload(items),html,'/'),html)});
+test('over-depth published menu preserves static navigation',async()=>{assert.equal(await nav.renderPublishedPrimaryNavigation(navPayload(Array.from({length:5},(_,i)=>item(i+1,i||null))),html,'/'),html)});
+test('valid published menu still renders active link',async()=>{assert.match(await nav.renderPublishedPrimaryNavigation(navPayload([item(1)]),html,'/service'),/aria-current="page">CMS_SENTINEL/)});

@@ -1,0 +1,4429 @@
+{
+  "version": 1,
+  "routes": [
+    {
+      "routePath": "/about/contact/",
+      "sourcePath": "public/legacy-pages/about/contact/index.html",
+      "sha256": "acb4690e6be1d0f340458533f85d215fa53f5c46dbcc9fa2a347d34d2b99e7a1",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 3085,
+          "end": 3089,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 3093,
+          "end": 3106,
+          "sourceText": " / تماس با ما"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3116,
+          "end": 3126,
+          "sourceText": "تماس با ما"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3181,
+          "end": 3196,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3204,
+          "end": 3258,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3307,
+          "end": 3322,
+          "sourceText": "راه‌های ارتباطی"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3330,
+          "end": 3359,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3399,
+          "end": 3412,
+          "sourceText": "درخواست خدمات"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3420,
+          "end": 3449,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        }
+      ]
+    },
+    {
+      "routePath": "/about/experts/",
+      "sourcePath": "public/legacy-pages/about/experts/index.html",
+      "sha256": "cfcb6b5b7136ca00ac52588f905fea389010bb1eaa62312f3a1b165be0ddea28",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 3070,
+          "end": 3074,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 3078,
+          "end": 3088,
+          "sourceText": " / متخصصان"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3098,
+          "end": 3105,
+          "sourceText": "متخصصان"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3160,
+          "end": 3175,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3183,
+          "end": 3237,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3286,
+          "end": 3295,
+          "sourceText": "معرفی تیم"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3303,
+          "end": 3332,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3372,
+          "end": 3390,
+          "sourceText": "صلاحیت‌های حرفه‌ای"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3398,
+          "end": 3427,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3480,
+          "end": 3498,
+          "sourceText": "ساختار معرفی متخصص"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3528,
+          "end": 3561,
+          "sourceText": "نمونه قالب — بدون محتوای منتشرشده"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3578,
+          "end": 3587,
+          "sourceText": "نام متخصص"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3596,
+          "end": 3622,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3642,
+          "end": 3656,
+          "sourceText": "صلاحیت حرفه‌ای"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3665,
+          "end": 3691,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3711,
+          "end": 3720,
+          "sourceText": "حوزه تخصص"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3729,
+          "end": 3755,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3775,
+          "end": 3785,
+          "sourceText": "تأیید هویت"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3794,
+          "end": 3820,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        }
+      ]
+    },
+    {
+      "routePath": "/about/",
+      "sourcePath": "public/legacy-pages/about/index.html",
+      "sha256": "f356f10d6a514b0d7c14f6517a9935e3517c86935d5c266917851897e2bcb0ad",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 3010,
+          "end": 3014,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 3018,
+          "end": 3036,
+          "sourceText": " / درباره و ارتباط"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3046,
+          "end": 3061,
+          "sourceText": "درباره و ارتباط"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3165,
+          "end": 3172,
+          "sourceText": "متخصصان"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3184,
+          "end": 3211,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3267,
+          "end": 3277,
+          "sourceText": "تماس با ما"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3289,
+          "end": 3316,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3380,
+          "end": 3395,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3403,
+          "end": 3457,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3506,
+          "end": 3518,
+          "sourceText": "معرفی مجموعه"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3526,
+          "end": 3555,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3595,
+          "end": 3606,
+          "sourceText": "اصول مراقبت"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3614,
+          "end": 3643,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        }
+      ]
+    },
+    {
+      "routePath": "/",
+      "sourcePath": "public/legacy-pages/index.html",
+      "sha256": "7519b35353a340a7a8c543055f37f30834ee7f602e7a1a7795476a95ac7bdb20",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 2854,
+          "end": 2879,
+          "sourceText": "تصویر مفهومی پرستار"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2939,
+          "end": 2964,
+          "sourceText": "گامی نو در مراقبت و سلامت"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 2976,
+          "end": 2991,
+          "sourceText": "اطلاعات و آموزش"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 2996,
+          "end": 3010,
+          "sourceText": "مراقبت در منزل"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3018,
+          "end": 3090,
+          "sourceText": "این نسخهٔ نمایشی، بخش‌های پیشنهادی وب‌سایت و آموزش سلامت را نشان می‌دهد."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3136,
+          "end": 3155,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3204,
+          "end": 3216,
+          "sourceText": "مشاهده خدمات"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3276,
+          "end": 3281,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3293,
+          "end": 3305,
+          "sourceText": "درباره بهسان"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3313,
+          "end": 3353,
+          "sourceText": "اطلاعات مجموعه پس از تأیید تکمیل می‌شود."
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3399,
+          "end": 3418,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0012",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 3433,
+          "end": 3465,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3540,
+          "end": 3562,
+          "sourceText": "بخش‌های پیشنهادی خدمات"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3591,
+          "end": 3682,
+          "sourceText": "این عنوان‌ها و مسیرها نمونهٔ ساختارند؛ ارائهٔ واقعی خدمات از سوی بهسان هنوز تأیید نشده است."
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3760,
+          "end": 3784,
+          "sourceText": "مراقبت و پرستاری در منزل"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3796,
+          "end": 3853,
+          "sourceText": "محتوای این بخش پس از تأیید اطلاعات کسب‌وکار تکمیل می‌شود."
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3920,
+          "end": 3935,
+          "sourceText": "مراقبت سالمندان"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3947,
+          "end": 4004,
+          "sourceText": "محتوای این بخش پس از تأیید اطلاعات کسب‌وکار تکمیل می‌شود."
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 4078,
+          "end": 4096,
+          "sourceText": "مراقبت پس از ترخیص"
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 4108,
+          "end": 4165,
+          "sourceText": "محتوای این بخش پس از تأیید اطلاعات کسب‌وکار تکمیل می‌شود."
+        },
+        {
+          "key": "s0021",
+          "kind": "text",
+          "start": 4231,
+          "end": 4249,
+          "sourceText": "ویزیت پزشک در منزل"
+        },
+        {
+          "key": "s0022",
+          "kind": "text",
+          "start": 4261,
+          "end": 4318,
+          "sourceText": "محتوای این بخش پس از تأیید اطلاعات کسب‌وکار تکمیل می‌شود."
+        },
+        {
+          "key": "s0023",
+          "kind": "text",
+          "start": 4383,
+          "end": 4394,
+          "sourceText": "مراقبت کودک"
+        },
+        {
+          "key": "s0024",
+          "kind": "text",
+          "start": 4406,
+          "end": 4463,
+          "sourceText": "محتوای این بخش پس از تأیید اطلاعات کسب‌وکار تکمیل می‌شود."
+        },
+        {
+          "key": "s0025",
+          "kind": "text",
+          "start": 4528,
+          "end": 4538,
+          "sourceText": "مراقبت زخم"
+        },
+        {
+          "key": "s0026",
+          "kind": "text",
+          "start": 4550,
+          "end": 4607,
+          "sourceText": "محتوای این بخش پس از تأیید اطلاعات کسب‌وکار تکمیل می‌شود."
+        },
+        {
+          "key": "s0027",
+          "kind": "text",
+          "start": 4680,
+          "end": 4698,
+          "sourceText": "فیزیوتراپی در منزل"
+        },
+        {
+          "key": "s0028",
+          "kind": "text",
+          "start": 4710,
+          "end": 4767,
+          "sourceText": "محتوای این بخش پس از تأیید اطلاعات کسب‌وکار تکمیل می‌شود."
+        },
+        {
+          "key": "s0029",
+          "kind": "text",
+          "start": 4837,
+          "end": 4852,
+          "sourceText": "تزریقات در منزل"
+        },
+        {
+          "key": "s0030",
+          "kind": "text",
+          "start": 4864,
+          "end": 4921,
+          "sourceText": "محتوای این بخش پس از تأیید اطلاعات کسب‌وکار تکمیل می‌شود."
+        },
+        {
+          "key": "s0031",
+          "kind": "text",
+          "start": 4986,
+          "end": 5013,
+          "sourceText": "خدمات ایرانیان خارج از کشور"
+        },
+        {
+          "key": "s0032",
+          "kind": "text",
+          "start": 5025,
+          "end": 5082,
+          "sourceText": "محتوای این بخش پس از تأیید اطلاعات کسب‌وکار تکمیل می‌شود."
+        },
+        {
+          "key": "s0033",
+          "kind": "text",
+          "start": 5140,
+          "end": 5152,
+          "sourceText": "آکادمی سلامت"
+        },
+        {
+          "key": "s0034",
+          "kind": "text",
+          "start": 5224,
+          "end": 5235,
+          "sourceText": "مقالات علمی"
+        },
+        {
+          "key": "s0035",
+          "kind": "text",
+          "start": 5247,
+          "end": 5274,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0036",
+          "kind": "text",
+          "start": 5345,
+          "end": 5356,
+          "sourceText": "آموزش عمومی"
+        },
+        {
+          "key": "s0037",
+          "kind": "text",
+          "start": 5368,
+          "end": 5395,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0038",
+          "kind": "text",
+          "start": 5456,
+          "end": 5463,
+          "sourceText": "ویدیوها"
+        },
+        {
+          "key": "s0039",
+          "kind": "text",
+          "start": 5475,
+          "end": 5502,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0040",
+          "kind": "text",
+          "start": 5573,
+          "end": 5597,
+          "sourceText": "پوسترها و اینفوگرافیک‌ها"
+        },
+        {
+          "key": "s0041",
+          "kind": "text",
+          "start": 5609,
+          "end": 5636,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0042",
+          "kind": "text",
+          "start": 5714,
+          "end": 5740,
+          "sourceText": "مسیر پیشنهادی دریافت خدمات"
+        },
+        {
+          "key": "s0043",
+          "kind": "text",
+          "start": 5780,
+          "end": 5782,
+          "sourceText": "۰1"
+        },
+        {
+          "key": "s0044",
+          "kind": "text",
+          "start": 5794,
+          "end": 5801,
+          "sourceText": "درخواست"
+        },
+        {
+          "key": "s0045",
+          "kind": "text",
+          "start": 5832,
+          "end": 5834,
+          "sourceText": "۰2"
+        },
+        {
+          "key": "s0046",
+          "kind": "text",
+          "start": 5846,
+          "end": 5858,
+          "sourceText": "بررسی نیازها"
+        },
+        {
+          "key": "s0047",
+          "kind": "text",
+          "start": 5889,
+          "end": 5891,
+          "sourceText": "۰3"
+        },
+        {
+          "key": "s0048",
+          "kind": "text",
+          "start": 5903,
+          "end": 5910,
+          "sourceText": "هماهنگی"
+        },
+        {
+          "key": "s0049",
+          "kind": "text",
+          "start": 5984,
+          "end": 5997,
+          "sourceText": "متخصصان بهسان"
+        },
+        {
+          "key": "s0050",
+          "kind": "text",
+          "start": 6005,
+          "end": 6043,
+          "sourceText": "معرفی تیم پس از تأیید اطلاعات حرفه‌ای."
+        },
+        {
+          "key": "s0051",
+          "kind": "text",
+          "start": 6082,
+          "end": 6100,
+          "sourceText": "مشاهده بخش متخصصان"
+        },
+        {
+          "key": "s0052",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 6115,
+          "end": 6143,
+          "sourceText": "تصویر نمونه تیم مراقبت"
+        },
+        {
+          "key": "s0053",
+          "kind": "text",
+          "start": 6212,
+          "end": 6228,
+          "sourceText": "اخبار و رویدادها"
+        },
+        {
+          "key": "s0054",
+          "kind": "text",
+          "start": 6299,
+          "end": 6325,
+          "sourceText": "اخبار پزشکی، علمی و دارویی"
+        },
+        {
+          "key": "s0055",
+          "kind": "text",
+          "start": 6382,
+          "end": 6398,
+          "sourceText": "رویدادهای آموزشی"
+        }
+      ]
+    },
+    {
+      "routePath": "/learn/drug-news/",
+      "sourcePath": "public/legacy-pages/learn/drug-news/index.html",
+      "sha256": "884a26173ed76469e2726023441b4cf1f8bcf1d39f5daa7ada6f440a02a7d97e",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2994,
+          "end": 2998,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 3002,
+          "end": 3017,
+          "sourceText": " / اخبار دارویی"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3027,
+          "end": 3039,
+          "sourceText": "اخبار دارویی"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3094,
+          "end": 3109,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3117,
+          "end": 3171,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3207,
+          "end": 3230,
+          "sourceText": "اطلاعیه‌های رسمی دارویی"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3238,
+          "end": 3276,
+          "sourceText": "در انتظار منبع معتبر و بازبینی تحریریه"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3303,
+          "end": 3313,
+          "sourceText": "ایمنی دارو"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3321,
+          "end": 3359,
+          "sourceText": "در انتظار منبع معتبر و بازبینی تحریریه"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3412,
+          "end": 3429,
+          "sourceText": "ساختار خبر دارویی"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3459,
+          "end": 3492,
+          "sourceText": "نمونه قالب — بدون محتوای منتشرشده"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3509,
+          "end": 3522,
+          "sourceText": "عنوان اطلاعیه"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3531,
+          "end": 3557,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3577,
+          "end": 3586,
+          "sourceText": "مرجع رسمی"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3595,
+          "end": 3621,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3641,
+          "end": 3646,
+          "sourceText": "تاریخ"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3655,
+          "end": 3681,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3701,
+          "end": 3715,
+          "sourceText": "بازبینی دارویی"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3724,
+          "end": 3750,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 3870,
+          "end": 3888,
+          "sourceText": "منابع مصوب این بخش"
+        },
+        {
+          "key": "s0021",
+          "kind": "text",
+          "start": 3967,
+          "end": 3979,
+          "sourceText": "News-Medical"
+        },
+        {
+          "key": "s0022",
+          "kind": "text",
+          "start": 4089,
+          "end": 4096,
+          "sourceText": "Reuters"
+        },
+        {
+          "key": "s0023",
+          "kind": "text",
+          "start": 4170,
+          "end": 4181,
+          "sourceText": "PharmaTimes"
+        },
+        {
+          "key": "s0024",
+          "kind": "text",
+          "start": 4198,
+          "end": 4301,
+          "sourceText": "این پیوندها فهرست منابع هستند، نه استناد به یک خبر یا مقاله مشخص. هنوز مطلب تأییدشده‌ای منتشر نشده است."
+        },
+        {
+          "key": "s0025",
+          "kind": "text",
+          "start": 4309,
+          "end": 4330,
+          "sourceText": "منابع و مراجع هر مطلب"
+        },
+        {
+          "key": "s0026",
+          "kind": "text",
+          "start": 4343,
+          "end": 4364,
+          "sourceText": "نام منبع و عنوان اصلی"
+        },
+        {
+          "key": "s0027",
+          "kind": "text",
+          "start": 4373,
+          "end": 4390,
+          "sourceText": "پس از انتخاب مطلب"
+        },
+        {
+          "key": "s0028",
+          "kind": "text",
+          "start": 4399,
+          "end": 4426,
+          "sourceText": "پیوند مستقیم و تاریخ انتشار"
+        },
+        {
+          "key": "s0029",
+          "kind": "text",
+          "start": 4435,
+          "end": 4451,
+          "sourceText": "پس از اعتبارسنجی"
+        },
+        {
+          "key": "s0030",
+          "kind": "text",
+          "start": 4460,
+          "end": 4493,
+          "sourceText": "نویسنده، DOI یا PMID در صورت وجود"
+        },
+        {
+          "key": "s0031",
+          "kind": "text",
+          "start": 4502,
+          "end": 4513,
+          "sourceText": "پس از بررسی"
+        }
+      ]
+    },
+    {
+      "routePath": "/learn/events/",
+      "sourcePath": "public/legacy-pages/learn/events/index.html",
+      "sha256": "f52b1b34871c5cf28324f323e17b08cffc97a03164d30fcd381959e5831d5e82",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2983,
+          "end": 2987,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2991,
+          "end": 3002,
+          "sourceText": " / رویدادها"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3012,
+          "end": 3020,
+          "sourceText": "رویدادها"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3075,
+          "end": 3090,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3098,
+          "end": 3152,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3201,
+          "end": 3209,
+          "sourceText": "سمینارها"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3217,
+          "end": 3246,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3286,
+          "end": 3302,
+          "sourceText": "رویدادهای آموزشی"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3310,
+          "end": 3339,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3392,
+          "end": 3412,
+          "sourceText": "ساختار رویداد آموزشی"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3442,
+          "end": 3475,
+          "sourceText": "نمونه قالب — بدون محتوای منتشرشده"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3492,
+          "end": 3504,
+          "sourceText": "عنوان رویداد"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3513,
+          "end": 3539,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3559,
+          "end": 3570,
+          "sourceText": "زمان و مکان"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3579,
+          "end": 3605,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3625,
+          "end": 3636,
+          "sourceText": "برگزارکننده"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3645,
+          "end": 3671,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3691,
+          "end": 3701,
+          "sourceText": "شرایط شرکت"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3710,
+          "end": 3736,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        }
+      ]
+    },
+    {
+      "routePath": "/learn/faqs/",
+      "sourcePath": "public/legacy-pages/learn/faqs/index.html",
+      "sha256": "62fd4122934fe2f39ce5cc2dc29f3667453051bad85c12b378de4a1cc692596c",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2999,
+          "end": 3003,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 3007,
+          "end": 3025,
+          "sourceText": " / پرسش‌های متداول"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3035,
+          "end": 3050,
+          "sourceText": "پرسش‌های متداول"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3105,
+          "end": 3120,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3128,
+          "end": 3182,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3231,
+          "end": 3243,
+          "sourceText": "دریافت خدمات"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3251,
+          "end": 3280,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3320,
+          "end": 3334,
+          "sourceText": "هماهنگی مراقبت"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3342,
+          "end": 3371,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        }
+      ]
+    },
+    {
+      "routePath": "/learn/",
+      "sourcePath": "public/legacy-pages/learn/index.html",
+      "sha256": "d4ac2b4622c6f9ec3c785968e31669b3fc3a4109999190c0084c5a3345a7deb0",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2917,
+          "end": 2921,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2925,
+          "end": 2946,
+          "sourceText": " / یادگیری و راهنماها"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 2956,
+          "end": 2974,
+          "sourceText": "یادگیری و راهنماها"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3078,
+          "end": 3089,
+          "sourceText": "مقالات علمی"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3101,
+          "end": 3128,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3193,
+          "end": 3204,
+          "sourceText": "آموزش عمومی"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3216,
+          "end": 3243,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3298,
+          "end": 3305,
+          "sourceText": "ویدیوها"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3317,
+          "end": 3344,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3409,
+          "end": 3433,
+          "sourceText": "پوسترها و اینفوگرافیک‌ها"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3445,
+          "end": 3472,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3531,
+          "end": 3553,
+          "sourceText": "اخبار و اطلاعات دارویی"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3565,
+          "end": 3592,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3647,
+          "end": 3655,
+          "sourceText": "رویدادها"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3667,
+          "end": 3694,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3747,
+          "end": 3762,
+          "sourceText": "پرسش‌های متداول"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3774,
+          "end": 3801,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3855,
+          "end": 3870,
+          "sourceText": "ابزارهای تعاملی"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3882,
+          "end": 3909,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 3968,
+          "end": 3975,
+          "sourceText": "خبرنامه"
+        },
+        {
+          "key": "s0021",
+          "kind": "text",
+          "start": 3987,
+          "end": 4014,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        }
+      ]
+    },
+    {
+      "routePath": "/learn/medical-news/",
+      "sourcePath": "public/legacy-pages/learn/medical-news/index.html",
+      "sha256": "6d94aff6e379e4c97212ee9e11a79b3aec88e8889825a2410de6cc02a3bfc1df",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2989,
+          "end": 2993,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2997,
+          "end": 3011,
+          "sourceText": " / اخبار پزشکی"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3021,
+          "end": 3032,
+          "sourceText": "اخبار پزشکی"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3087,
+          "end": 3102,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3110,
+          "end": 3164,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3200,
+          "end": 3216,
+          "sourceText": "پژوهش‌های بالینی"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3224,
+          "end": 3262,
+          "sourceText": "در انتظار منبع معتبر و بازبینی تحریریه"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3289,
+          "end": 3300,
+          "sourceText": "سلامت عمومی"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3308,
+          "end": 3346,
+          "sourceText": "در انتظار منبع معتبر و بازبینی تحریریه"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3399,
+          "end": 3415,
+          "sourceText": "ساختار خبر پزشکی"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3445,
+          "end": 3478,
+          "sourceText": "نمونه قالب — بدون محتوای منتشرشده"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3495,
+          "end": 3504,
+          "sourceText": "عنوان خبر"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3513,
+          "end": 3539,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3559,
+          "end": 3571,
+          "sourceText": "تاریخ و منبع"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3580,
+          "end": 3606,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3626,
+          "end": 3631,
+          "sourceText": "خلاصه"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3640,
+          "end": 3666,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3686,
+          "end": 3693,
+          "sourceText": "بازبینی"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3702,
+          "end": 3728,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 3848,
+          "end": 3866,
+          "sourceText": "منابع مصوب این بخش"
+        },
+        {
+          "key": "s0021",
+          "kind": "text",
+          "start": 3945,
+          "end": 3957,
+          "sourceText": "News-Medical"
+        },
+        {
+          "key": "s0022",
+          "kind": "text",
+          "start": 3974,
+          "end": 4077,
+          "sourceText": "این پیوندها فهرست منابع هستند، نه استناد به یک خبر یا مقاله مشخص. هنوز مطلب تأییدشده‌ای منتشر نشده است."
+        },
+        {
+          "key": "s0023",
+          "kind": "text",
+          "start": 4085,
+          "end": 4106,
+          "sourceText": "منابع و مراجع هر مطلب"
+        },
+        {
+          "key": "s0024",
+          "kind": "text",
+          "start": 4119,
+          "end": 4140,
+          "sourceText": "نام منبع و عنوان اصلی"
+        },
+        {
+          "key": "s0025",
+          "kind": "text",
+          "start": 4149,
+          "end": 4166,
+          "sourceText": "پس از انتخاب مطلب"
+        },
+        {
+          "key": "s0026",
+          "kind": "text",
+          "start": 4175,
+          "end": 4202,
+          "sourceText": "پیوند مستقیم و تاریخ انتشار"
+        },
+        {
+          "key": "s0027",
+          "kind": "text",
+          "start": 4211,
+          "end": 4227,
+          "sourceText": "پس از اعتبارسنجی"
+        },
+        {
+          "key": "s0028",
+          "kind": "text",
+          "start": 4236,
+          "end": 4269,
+          "sourceText": "نویسنده، DOI یا PMID در صورت وجود"
+        },
+        {
+          "key": "s0029",
+          "kind": "text",
+          "start": 4278,
+          "end": 4289,
+          "sourceText": "پس از بررسی"
+        }
+      ]
+    },
+    {
+      "routePath": "/learn/news-drugs/",
+      "sourcePath": "public/legacy-pages/learn/news-drugs/index.html",
+      "sha256": "c38a85a1807465f07aaa2bd9384e79d978a9e4054625e66016c1728effcc8c07",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 3007,
+          "end": 3011,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 3015,
+          "end": 3040,
+          "sourceText": " / اخبار و اطلاعات دارویی"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3050,
+          "end": 3072,
+          "sourceText": "اخبار و اطلاعات دارویی"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3127,
+          "end": 3142,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3150,
+          "end": 3204,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3290,
+          "end": 3301,
+          "sourceText": "اخبار پزشکی"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3313,
+          "end": 3342,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3419,
+          "end": 3429,
+          "sourceText": "اخبار علمی"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3441,
+          "end": 3470,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3544,
+          "end": 3556,
+          "sourceText": "اخبار دارویی"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3568,
+          "end": 3597,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3715,
+          "end": 3733,
+          "sourceText": "منابع مصوب این بخش"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3812,
+          "end": 3824,
+          "sourceText": "News-Medical"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3934,
+          "end": 3941,
+          "sourceText": "Reuters"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 4015,
+          "end": 4026,
+          "sourceText": "PharmaTimes"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 4043,
+          "end": 4146,
+          "sourceText": "این پیوندها فهرست منابع هستند، نه استناد به یک خبر یا مقاله مشخص. هنوز مطلب تأییدشده‌ای منتشر نشده است."
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 4154,
+          "end": 4175,
+          "sourceText": "منابع و مراجع هر مطلب"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 4188,
+          "end": 4209,
+          "sourceText": "نام منبع و عنوان اصلی"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 4218,
+          "end": 4235,
+          "sourceText": "پس از انتخاب مطلب"
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 4244,
+          "end": 4271,
+          "sourceText": "پیوند مستقیم و تاریخ انتشار"
+        },
+        {
+          "key": "s0021",
+          "kind": "text",
+          "start": 4280,
+          "end": 4296,
+          "sourceText": "پس از اعتبارسنجی"
+        },
+        {
+          "key": "s0022",
+          "kind": "text",
+          "start": 4305,
+          "end": 4338,
+          "sourceText": "نویسنده، DOI یا PMID در صورت وجود"
+        },
+        {
+          "key": "s0023",
+          "kind": "text",
+          "start": 4347,
+          "end": 4358,
+          "sourceText": "پس از بررسی"
+        }
+      ]
+    },
+    {
+      "routePath": "/learn/newsletter/",
+      "sourcePath": "public/legacy-pages/learn/newsletter/index.html",
+      "sha256": "bcbf41c65a07a820d18103180cf6e0268a66d754dc91dc98ee66687f0692f178",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2977,
+          "end": 2981,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2985,
+          "end": 2995,
+          "sourceText": " / خبرنامه"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3005,
+          "end": 3012,
+          "sourceText": "خبرنامه"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3067,
+          "end": 3082,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3090,
+          "end": 3144,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3193,
+          "end": 3204,
+          "sourceText": "آموزش سلامت"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3212,
+          "end": 3241,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3281,
+          "end": 3294,
+          "sourceText": "تازه‌های علمی"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3302,
+          "end": 3331,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        }
+      ]
+    },
+    {
+      "routePath": "/learn/public-education/",
+      "sourcePath": "public/legacy-pages/learn/public-education/index.html",
+      "sha256": "8cfd7b3848bf3a23432c954237c7c138e697aafbc3ae01ce18f466322d89b40c",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2979,
+          "end": 2983,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2987,
+          "end": 3001,
+          "sourceText": " / آموزش عمومی"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3011,
+          "end": 3022,
+          "sourceText": "آموزش عمومی"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3077,
+          "end": 3092,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3100,
+          "end": 3154,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3203,
+          "end": 3224,
+          "sourceText": "آموزش مراقبان خانواده"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3232,
+          "end": 3261,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3301,
+          "end": 3314,
+          "sourceText": "سلامت در منزل"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3322,
+          "end": 3351,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3391,
+          "end": 3410,
+          "sourceText": "پیشگیری و سبک زندگی"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3418,
+          "end": 3447,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3500,
+          "end": 3521,
+          "sourceText": "ساختار راهنمای آموزشی"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3551,
+          "end": 3584,
+          "sourceText": "نمونه قالب — بدون محتوای منتشرشده"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3601,
+          "end": 3612,
+          "sourceText": "موضوع آموزش"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3621,
+          "end": 3647,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3667,
+          "end": 3672,
+          "sourceText": "مخاطب"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3681,
+          "end": 3707,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3727,
+          "end": 3732,
+          "sourceText": "منابع"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3741,
+          "end": 3767,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 3787,
+          "end": 3800,
+          "sourceText": "بازبینی پزشکی"
+        },
+        {
+          "key": "s0021",
+          "kind": "text",
+          "start": 3809,
+          "end": 3835,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        }
+      ]
+    },
+    {
+      "routePath": "/learn/science-news/",
+      "sourcePath": "public/legacy-pages/learn/science-news/index.html",
+      "sha256": "2002177776ceefee91853140c8b74649ab8150f559bf51274953a863b8a149b2",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2987,
+          "end": 2991,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2995,
+          "end": 3008,
+          "sourceText": " / اخبار علمی"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3018,
+          "end": 3028,
+          "sourceText": "اخبار علمی"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3083,
+          "end": 3098,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3106,
+          "end": 3160,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3196,
+          "end": 3211,
+          "sourceText": "پژوهش‌های سلامت"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3219,
+          "end": 3257,
+          "sourceText": "در انتظار منبع معتبر و بازبینی تحریریه"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3284,
+          "end": 3296,
+          "sourceText": "فناوری سلامت"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3304,
+          "end": 3342,
+          "sourceText": "در انتظار منبع معتبر و بازبینی تحریریه"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3395,
+          "end": 3410,
+          "sourceText": "ساختار خبر علمی"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3440,
+          "end": 3473,
+          "sourceText": "نمونه قالب — بدون محتوای منتشرشده"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3490,
+          "end": 3499,
+          "sourceText": "عنوان خبر"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3508,
+          "end": 3534,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3554,
+          "end": 3566,
+          "sourceText": "تاریخ و منبع"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3575,
+          "end": 3601,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3621,
+          "end": 3626,
+          "sourceText": "خلاصه"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3635,
+          "end": 3661,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3681,
+          "end": 3688,
+          "sourceText": "بازبینی"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3697,
+          "end": 3723,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 3843,
+          "end": 3861,
+          "sourceText": "منابع مصوب این بخش"
+        },
+        {
+          "key": "s0021",
+          "kind": "text",
+          "start": 3940,
+          "end": 3952,
+          "sourceText": "News-Medical"
+        },
+        {
+          "key": "s0022",
+          "kind": "text",
+          "start": 3969,
+          "end": 4072,
+          "sourceText": "این پیوندها فهرست منابع هستند، نه استناد به یک خبر یا مقاله مشخص. هنوز مطلب تأییدشده‌ای منتشر نشده است."
+        },
+        {
+          "key": "s0023",
+          "kind": "text",
+          "start": 4080,
+          "end": 4101,
+          "sourceText": "منابع و مراجع هر مطلب"
+        },
+        {
+          "key": "s0024",
+          "kind": "text",
+          "start": 4114,
+          "end": 4135,
+          "sourceText": "نام منبع و عنوان اصلی"
+        },
+        {
+          "key": "s0025",
+          "kind": "text",
+          "start": 4144,
+          "end": 4161,
+          "sourceText": "پس از انتخاب مطلب"
+        },
+        {
+          "key": "s0026",
+          "kind": "text",
+          "start": 4170,
+          "end": 4197,
+          "sourceText": "پیوند مستقیم و تاریخ انتشار"
+        },
+        {
+          "key": "s0027",
+          "kind": "text",
+          "start": 4206,
+          "end": 4222,
+          "sourceText": "پس از اعتبارسنجی"
+        },
+        {
+          "key": "s0028",
+          "kind": "text",
+          "start": 4231,
+          "end": 4264,
+          "sourceText": "نویسنده، DOI یا PMID در صورت وجود"
+        },
+        {
+          "key": "s0029",
+          "kind": "text",
+          "start": 4273,
+          "end": 4284,
+          "sourceText": "پس از بررسی"
+        }
+      ]
+    },
+    {
+      "routePath": "/learn/science/",
+      "sourcePath": "public/legacy-pages/learn/science/index.html",
+      "sha256": "c46e10a242badf4227c05f114bbba2b63940bfdabd99e1acdc40380b1811715a",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2988,
+          "end": 2992,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2996,
+          "end": 3010,
+          "sourceText": " / مقالات علمی"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3020,
+          "end": 3031,
+          "sourceText": "مقالات علمی"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3086,
+          "end": 3101,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3109,
+          "end": 3163,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3212,
+          "end": 3229,
+          "sourceText": "پژوهش‌های پرستاری"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3237,
+          "end": 3266,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3306,
+          "end": 3320,
+          "sourceText": "سلامت سالمندان"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3328,
+          "end": 3357,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3397,
+          "end": 3418,
+          "sourceText": "پژوهش‌های سلامت عمومی"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3426,
+          "end": 3455,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3508,
+          "end": 3526,
+          "sourceText": "ساختار مقالات علمی"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3556,
+          "end": 3589,
+          "sourceText": "نمونه قالب — بدون محتوای منتشرشده"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3606,
+          "end": 3617,
+          "sourceText": "عنوان پژوهش"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3626,
+          "end": 3652,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3672,
+          "end": 3690,
+          "sourceText": "منبع و شناسه پژوهش"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3699,
+          "end": 3725,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3745,
+          "end": 3763,
+          "sourceText": "خلاصه و محدودیت‌ها"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3772,
+          "end": 3798,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 3818,
+          "end": 3830,
+          "sourceText": "بازبینی علمی"
+        },
+        {
+          "key": "s0021",
+          "kind": "text",
+          "start": 3839,
+          "end": 3865,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0022",
+          "kind": "text",
+          "start": 3985,
+          "end": 4003,
+          "sourceText": "منابع مصوب این بخش"
+        },
+        {
+          "key": "s0023",
+          "kind": "text",
+          "start": 4074,
+          "end": 4078,
+          "sourceText": "NEJM"
+        },
+        {
+          "key": "s0024",
+          "kind": "text",
+          "start": 4160,
+          "end": 4166,
+          "sourceText": "PubMed"
+        },
+        {
+          "key": "s0025",
+          "kind": "text",
+          "start": 4242,
+          "end": 4252,
+          "sourceText": "The Lancet"
+        },
+        {
+          "key": "s0026",
+          "kind": "text",
+          "start": 4269,
+          "end": 4372,
+          "sourceText": "این پیوندها فهرست منابع هستند، نه استناد به یک خبر یا مقاله مشخص. هنوز مطلب تأییدشده‌ای منتشر نشده است."
+        },
+        {
+          "key": "s0027",
+          "kind": "text",
+          "start": 4380,
+          "end": 4401,
+          "sourceText": "منابع و مراجع هر مطلب"
+        },
+        {
+          "key": "s0028",
+          "kind": "text",
+          "start": 4414,
+          "end": 4435,
+          "sourceText": "نام منبع و عنوان اصلی"
+        },
+        {
+          "key": "s0029",
+          "kind": "text",
+          "start": 4444,
+          "end": 4461,
+          "sourceText": "پس از انتخاب مطلب"
+        },
+        {
+          "key": "s0030",
+          "kind": "text",
+          "start": 4470,
+          "end": 4497,
+          "sourceText": "پیوند مستقیم و تاریخ انتشار"
+        },
+        {
+          "key": "s0031",
+          "kind": "text",
+          "start": 4506,
+          "end": 4522,
+          "sourceText": "پس از اعتبارسنجی"
+        },
+        {
+          "key": "s0032",
+          "kind": "text",
+          "start": 4531,
+          "end": 4564,
+          "sourceText": "نویسنده، DOI یا PMID در صورت وجود"
+        },
+        {
+          "key": "s0033",
+          "kind": "text",
+          "start": 4573,
+          "end": 4584,
+          "sourceText": "پس از بررسی"
+        }
+      ]
+    },
+    {
+      "routePath": "/learn/tools/",
+      "sourcePath": "public/legacy-pages/learn/tools/index.html",
+      "sha256": "33c378d4b770b7f39dd9cbfa91946fc58868d32486ddf0a73634f9f64116af35",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2998,
+          "end": 3002,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 3006,
+          "end": 3024,
+          "sourceText": " / ابزارهای تعاملی"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3034,
+          "end": 3049,
+          "sourceText": "ابزارهای تعاملی"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3104,
+          "end": 3119,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3127,
+          "end": 3181,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3230,
+          "end": 3244,
+          "sourceText": "چک‌لیست مراقبت"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3252,
+          "end": 3281,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3321,
+          "end": 3336,
+          "sourceText": "راهنماهای سلامت"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3344,
+          "end": 3373,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3430,
+          "end": 3452,
+          "sourceText": "چک‌لیست هماهنگی مراقبت"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3460,
+          "end": 3530,
+          "sourceText": "ابزار آزمایشی سازمان‌دهی امور؛ بدون توصیه پزشکی یا ذخیره اطلاعات شخصی."
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3567,
+          "end": 3580,
+          "sourceText": "موارد هماهنگی"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3620,
+          "end": 3636,
+          "sourceText": " تعیین زمان تماس"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3675,
+          "end": 3694,
+          "sourceText": " هماهنگی با خانواده"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3733,
+          "end": 3763,
+          "sourceText": " آماده‌سازی پرسش‌ها برای متخصص"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3818,
+          "end": 3824,
+          "sourceText": "۰ از ۳"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3878,
+          "end": 3896,
+          "sourceText": "پاک کردن انتخاب‌ها"
+        }
+      ]
+    },
+    {
+      "routePath": "/learn/videos/",
+      "sourcePath": "public/legacy-pages/learn/videos/index.html",
+      "sha256": "9329f17ad8d72c2f707be839541bce9982e8f2375c9dd302e8e4bcc6ac1041e2",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2981,
+          "end": 2985,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2989,
+          "end": 2999,
+          "sourceText": " / ویدیوها"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3009,
+          "end": 3016,
+          "sourceText": "ویدیوها"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3071,
+          "end": 3086,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3094,
+          "end": 3148,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3197,
+          "end": 3209,
+          "sourceText": "آموزش مراقبت"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3217,
+          "end": 3246,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3286,
+          "end": 3297,
+          "sourceText": "سلامت عمومی"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3305,
+          "end": 3334,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3387,
+          "end": 3407,
+          "sourceText": "ساختار ویدئوی آموزشی"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3437,
+          "end": 3470,
+          "sourceText": "نمونه قالب — بدون محتوای منتشرشده"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3487,
+          "end": 3498,
+          "sourceText": "عنوان ویدئو"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3507,
+          "end": 3533,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3553,
+          "end": 3562,
+          "sourceText": "مدت ویدئو"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3571,
+          "end": 3597,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3617,
+          "end": 3630,
+          "sourceText": "زیرنویس و متن"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3639,
+          "end": 3665,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3685,
+          "end": 3696,
+          "sourceText": "حقوق انتشار"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3705,
+          "end": 3731,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        }
+      ]
+    },
+    {
+      "routePath": "/learn/visual-education/",
+      "sourcePath": "public/legacy-pages/learn/visual-education/index.html",
+      "sha256": "09d8e996624e6f2c1af5076c949c33f68cf0a131bb3332db26a4b9e35cca25ca",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 3005,
+          "end": 3009,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 3013,
+          "end": 3040,
+          "sourceText": " / پوسترها و اینفوگرافیک‌ها"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3050,
+          "end": 3074,
+          "sourceText": "پوسترها و اینفوگرافیک‌ها"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3129,
+          "end": 3144,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3152,
+          "end": 3206,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3255,
+          "end": 3270,
+          "sourceText": "پوسترهای آموزشی"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3278,
+          "end": 3307,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3347,
+          "end": 3364,
+          "sourceText": "اینفوگرافیک سلامت"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3372,
+          "end": 3401,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3454,
+          "end": 3473,
+          "sourceText": "ساختار پوستر آموزشی"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3503,
+          "end": 3536,
+          "sourceText": "نمونه قالب — بدون محتوای منتشرشده"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3553,
+          "end": 3564,
+          "sourceText": "عنوان پوستر"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3573,
+          "end": 3599,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3619,
+          "end": 3638,
+          "sourceText": "توضیح جایگزین تصویر"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3647,
+          "end": 3673,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3693,
+          "end": 3697,
+          "sourceText": "منبع"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3706,
+          "end": 3732,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3752,
+          "end": 3763,
+          "sourceText": "حقوق انتشار"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3772,
+          "end": 3798,
+          "sourceText": "در انتظار اطلاعات تأییدشده"
+        }
+      ]
+    },
+    {
+      "routePath": "/search/",
+      "sourcePath": "public/legacy-pages/search/index.html",
+      "sha256": "e20d122ec9441c795f56f554b900f4ceedb06ee25278bca3f76d2cc20303c7a3",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2971,
+          "end": 2982,
+          "sourceText": "جستجوی سایت"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 3052,
+          "end": 3062,
+          "sourceText": "عنوان صفحه"
+        }
+      ]
+    },
+    {
+      "routePath": "/services/child/",
+      "sourcePath": "public/legacy-pages/services/child/index.html",
+      "sha256": "3259922f56c728ac0a75d76caafd111ddcdc28524a38da02501854ef2ca7de45",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2948,
+          "end": 2974,
+          "sourceText": "خانه / خدمات / مراقبت کودک"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2984,
+          "end": 2995,
+          "sourceText": "مراقبت کودک"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3056,
+          "end": 3061,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3073,
+          "end": 3083,
+          "sourceText": "معرفی خدمت"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3091,
+          "end": 3176,
+          "sourceText": "این صفحه نامزد ساختار خدمات است؛ ارائه خدمت، شرایط و محدوده پوشش هنوز تأیید نشده است."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3216,
+          "end": 3235,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0007",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 3250,
+          "end": 3282,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3371,
+          "end": 3393,
+          "sourceText": "محورهای مراقبت در منزل"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3458,
+          "end": 3472,
+          "sourceText": "برنامه مراقبتی"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3480,
+          "end": 3502,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3557,
+          "end": 3570,
+          "sourceText": "هماهنگی خدمات"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3578,
+          "end": 3600,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3655,
+          "end": 3668,
+          "sourceText": "پیگیری نیازها"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3676,
+          "end": 3698,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3765,
+          "end": 3784,
+          "sourceText": "فرآیند دریافت خدمات"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3792,
+          "end": 3854,
+          "sourceText": "درخواست ← بررسی نیازها ← هماهنگی ← شروع خدمت (فرآیند پیشنهادی)"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3908,
+          "end": 3913,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3925,
+          "end": 3937,
+          "sourceText": "درباره بهسان"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3945,
+          "end": 4000,
+          "sourceText": "معرفی تیم و اطلاعات حرفه‌ای پس از تأیید تکمیل خواهد شد."
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 4040,
+          "end": 4059,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0021",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 4074,
+          "end": 4106,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        }
+      ]
+    },
+    {
+      "routePath": "/services/doctor/",
+      "sourcePath": "public/legacy-pages/services/doctor/index.html",
+      "sha256": "90c23a9f743ac99f6d029e07b4682baf72affb7c1a790a82e82c8c2aa0a50192",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2961,
+          "end": 2994,
+          "sourceText": "خانه / خدمات / ویزیت پزشک در منزل"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 3004,
+          "end": 3022,
+          "sourceText": "ویزیت پزشک در منزل"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3083,
+          "end": 3088,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3100,
+          "end": 3110,
+          "sourceText": "معرفی خدمت"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3118,
+          "end": 3203,
+          "sourceText": "این صفحه نامزد ساختار خدمات است؛ ارائه خدمت، شرایط و محدوده پوشش هنوز تأیید نشده است."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3243,
+          "end": 3262,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0007",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 3277,
+          "end": 3309,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3398,
+          "end": 3420,
+          "sourceText": "محورهای مراقبت در منزل"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3485,
+          "end": 3499,
+          "sourceText": "برنامه مراقبتی"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3507,
+          "end": 3529,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3584,
+          "end": 3597,
+          "sourceText": "هماهنگی خدمات"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3605,
+          "end": 3627,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3682,
+          "end": 3695,
+          "sourceText": "پیگیری نیازها"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3703,
+          "end": 3725,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3792,
+          "end": 3811,
+          "sourceText": "فرآیند دریافت خدمات"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3819,
+          "end": 3881,
+          "sourceText": "درخواست ← بررسی نیازها ← هماهنگی ← شروع خدمت (فرآیند پیشنهادی)"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3935,
+          "end": 3940,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3952,
+          "end": 3964,
+          "sourceText": "درباره بهسان"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3972,
+          "end": 4027,
+          "sourceText": "معرفی تیم و اطلاعات حرفه‌ای پس از تأیید تکمیل خواهد شد."
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 4067,
+          "end": 4086,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0021",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 4101,
+          "end": 4133,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        }
+      ]
+    },
+    {
+      "routePath": "/services/elderly/",
+      "sourcePath": "public/legacy-pages/services/elderly/index.html",
+      "sha256": "004937615390b7ae284959512f1883a9773193fbd86903ca0532b129f0e74c48",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2954,
+          "end": 2984,
+          "sourceText": "خانه / خدمات / مراقبت سالمندان"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2994,
+          "end": 3009,
+          "sourceText": "مراقبت سالمندان"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3070,
+          "end": 3075,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3087,
+          "end": 3097,
+          "sourceText": "معرفی خدمت"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3105,
+          "end": 3190,
+          "sourceText": "این صفحه نامزد ساختار خدمات است؛ ارائه خدمت، شرایط و محدوده پوشش هنوز تأیید نشده است."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3230,
+          "end": 3249,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0007",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 3264,
+          "end": 3296,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3385,
+          "end": 3407,
+          "sourceText": "محورهای مراقبت در منزل"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3472,
+          "end": 3486,
+          "sourceText": "برنامه مراقبتی"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3494,
+          "end": 3516,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3571,
+          "end": 3584,
+          "sourceText": "هماهنگی خدمات"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3592,
+          "end": 3614,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3669,
+          "end": 3682,
+          "sourceText": "پیگیری نیازها"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3690,
+          "end": 3712,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3779,
+          "end": 3798,
+          "sourceText": "فرآیند دریافت خدمات"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3806,
+          "end": 3868,
+          "sourceText": "درخواست ← بررسی نیازها ← هماهنگی ← شروع خدمت (فرآیند پیشنهادی)"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3922,
+          "end": 3927,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3939,
+          "end": 3951,
+          "sourceText": "درباره بهسان"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3959,
+          "end": 4014,
+          "sourceText": "معرفی تیم و اطلاعات حرفه‌ای پس از تأیید تکمیل خواهد شد."
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 4054,
+          "end": 4073,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0021",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 4088,
+          "end": 4120,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        }
+      ]
+    },
+    {
+      "routePath": "/services/expat/",
+      "sourcePath": "public/legacy-pages/services/expat/index.html",
+      "sha256": "f50022a4429fdd00801c7df589d68bc95dc2411379fcaf28a565dd20a60f7a78",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 3007,
+          "end": 3011,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 3015,
+          "end": 3045,
+          "sourceText": " / خدمات ایرانیان خارج از کشور"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3055,
+          "end": 3082,
+          "sourceText": "خدمات ایرانیان خارج از کشور"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3143,
+          "end": 3148,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3160,
+          "end": 3170,
+          "sourceText": "معرفی خدمت"
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3178,
+          "end": 3250,
+          "sourceText": "شرح دقیق خدمت، شرایط دریافت و محدوده پوشش پس از تأیید مجموعه درج می‌شود."
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3290,
+          "end": 3309,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0008",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 3324,
+          "end": 3356,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3445,
+          "end": 3467,
+          "sourceText": "محورهای مراقبت در منزل"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3532,
+          "end": 3546,
+          "sourceText": "برنامه مراقبتی"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3554,
+          "end": 3576,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3631,
+          "end": 3644,
+          "sourceText": "هماهنگی خدمات"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3652,
+          "end": 3674,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3729,
+          "end": 3742,
+          "sourceText": "پیگیری نیازها"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3750,
+          "end": 3772,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3839,
+          "end": 3858,
+          "sourceText": "فرآیند دریافت خدمات"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3866,
+          "end": 3928,
+          "sourceText": "درخواست ← بررسی نیازها ← هماهنگی ← شروع خدمت (فرآیند پیشنهادی)"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3982,
+          "end": 3987,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3999,
+          "end": 4011,
+          "sourceText": "درباره بهسان"
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 4019,
+          "end": 4074,
+          "sourceText": "معرفی تیم و اطلاعات حرفه‌ای پس از تأیید تکمیل خواهد شد."
+        },
+        {
+          "key": "s0021",
+          "kind": "text",
+          "start": 4114,
+          "end": 4133,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0022",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 4148,
+          "end": 4180,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        }
+      ]
+    },
+    {
+      "routePath": "/services/home-care/",
+      "sourcePath": "public/legacy-pages/services/home-care/index.html",
+      "sha256": "84237062bef1e5a633853eaa2e93b486b2b8b0f990e4882f7ae219ca42d8e6b7",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2997,
+          "end": 3001,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 3005,
+          "end": 3032,
+          "sourceText": " / مراقبت و پرستاری در منزل"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3042,
+          "end": 3066,
+          "sourceText": "مراقبت و پرستاری در منزل"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3127,
+          "end": 3132,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3144,
+          "end": 3154,
+          "sourceText": "معرفی خدمت"
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3162,
+          "end": 3234,
+          "sourceText": "شرح دقیق خدمت، شرایط دریافت و محدوده پوشش پس از تأیید مجموعه درج می‌شود."
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3274,
+          "end": 3293,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0008",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 3308,
+          "end": 3340,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3429,
+          "end": 3451,
+          "sourceText": "محورهای مراقبت در منزل"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3516,
+          "end": 3530,
+          "sourceText": "برنامه مراقبتی"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3538,
+          "end": 3560,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3615,
+          "end": 3628,
+          "sourceText": "هماهنگی خدمات"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3636,
+          "end": 3658,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3713,
+          "end": 3726,
+          "sourceText": "پیگیری نیازها"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3734,
+          "end": 3756,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3823,
+          "end": 3842,
+          "sourceText": "فرآیند دریافت خدمات"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3850,
+          "end": 3912,
+          "sourceText": "درخواست ← بررسی نیازها ← هماهنگی ← شروع خدمت (فرآیند پیشنهادی)"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3966,
+          "end": 3971,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3983,
+          "end": 3995,
+          "sourceText": "درباره بهسان"
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 4003,
+          "end": 4058,
+          "sourceText": "معرفی تیم و اطلاعات حرفه‌ای پس از تأیید تکمیل خواهد شد."
+        },
+        {
+          "key": "s0021",
+          "kind": "text",
+          "start": 4098,
+          "end": 4117,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0022",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 4132,
+          "end": 4164,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        },
+        {
+          "key": "s0023",
+          "kind": "text",
+          "start": 4239,
+          "end": 4254,
+          "sourceText": "موضوعات این بخش"
+        },
+        {
+          "key": "s0024",
+          "kind": "text",
+          "start": 4262,
+          "end": 4316,
+          "sourceText": "دسته‌بندی پیشنهادی؛ محتوا و خدمات هنوز تأیید نشده‌اند."
+        },
+        {
+          "key": "s0025",
+          "kind": "text",
+          "start": 4365,
+          "end": 4380,
+          "sourceText": "مراقبت سالمندان"
+        },
+        {
+          "key": "s0026",
+          "kind": "text",
+          "start": 4388,
+          "end": 4417,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0027",
+          "kind": "text",
+          "start": 4457,
+          "end": 4475,
+          "sourceText": "مراقبت پس از ترخیص"
+        },
+        {
+          "key": "s0028",
+          "kind": "text",
+          "start": 4483,
+          "end": 4512,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0029",
+          "kind": "text",
+          "start": 4552,
+          "end": 4574,
+          "sourceText": "هماهنگی مراقبت در منزل"
+        },
+        {
+          "key": "s0030",
+          "kind": "text",
+          "start": 4582,
+          "end": 4611,
+          "sourceText": "در انتظار بررسی و تکمیل محتوا"
+        },
+        {
+          "key": "s0031",
+          "kind": "text",
+          "start": 4675,
+          "end": 4698,
+          "sourceText": "دسته‌های پیشنهادی خدمات"
+        },
+        {
+          "key": "s0032",
+          "kind": "text",
+          "start": 4706,
+          "end": 4742,
+          "sourceText": "ارائه این خدمات هنوز تأیید نشده است."
+        },
+        {
+          "key": "s0033",
+          "kind": "text",
+          "start": 4818,
+          "end": 4833,
+          "sourceText": "مراقبت سالمندان"
+        },
+        {
+          "key": "s0034",
+          "kind": "text",
+          "start": 4897,
+          "end": 4915,
+          "sourceText": "مراقبت پس از ترخیص"
+        },
+        {
+          "key": "s0035",
+          "kind": "text",
+          "start": 4971,
+          "end": 4989,
+          "sourceText": "ویزیت پزشک در منزل"
+        },
+        {
+          "key": "s0036",
+          "kind": "text",
+          "start": 5044,
+          "end": 5055,
+          "sourceText": "مراقبت کودک"
+        },
+        {
+          "key": "s0037",
+          "kind": "text",
+          "start": 5110,
+          "end": 5120,
+          "sourceText": "مراقبت زخم"
+        },
+        {
+          "key": "s0038",
+          "kind": "text",
+          "start": 5183,
+          "end": 5201,
+          "sourceText": "فیزیوتراپی در منزل"
+        },
+        {
+          "key": "s0039",
+          "kind": "text",
+          "start": 5261,
+          "end": 5276,
+          "sourceText": "تزریقات در منزل"
+        }
+      ]
+    },
+    {
+      "routePath": "/services/",
+      "sourcePath": "public/legacy-pages/services/index.html",
+      "sha256": "db3a0a381379fe8b554d6ce7c6c30ed4c7a797fc4f81affe6a8bbb4158cf986c",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2894,
+          "end": 2898,
+          "sourceText": "خانه"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2902,
+          "end": 2919,
+          "sourceText": " / خدمات و مراقبت"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 2929,
+          "end": 2943,
+          "sourceText": "خدمات و مراقبت"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3049,
+          "end": 3073,
+          "sourceText": "مراقبت و پرستاری در منزل"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3085,
+          "end": 3112,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3166,
+          "end": 3193,
+          "sourceText": "خدمات ایرانیان خارج از کشور"
+        },
+        {
+          "key": "s0007",
+          "kind": "text",
+          "start": 3205,
+          "end": 3232,
+          "sourceText": "مشاهده بخش و اطلاعات تکمیلی"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3296,
+          "end": 3319,
+          "sourceText": "دسته‌های پیشنهادی خدمات"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3327,
+          "end": 3363,
+          "sourceText": "ارائه این خدمات هنوز تأیید نشده است."
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3436,
+          "end": 3451,
+          "sourceText": "مراقبت سالمندان"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3512,
+          "end": 3530,
+          "sourceText": "مراقبت پس از ترخیص"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3583,
+          "end": 3601,
+          "sourceText": "ویزیت پزشک در منزل"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3653,
+          "end": 3664,
+          "sourceText": "مراقبت کودک"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3716,
+          "end": 3726,
+          "sourceText": "مراقبت زخم"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3786,
+          "end": 3804,
+          "sourceText": "فیزیوتراپی در منزل"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3861,
+          "end": 3876,
+          "sourceText": "تزریقات در منزل"
+        }
+      ]
+    },
+    {
+      "routePath": "/services/injections/",
+      "sourcePath": "public/legacy-pages/services/injections/index.html",
+      "sha256": "398079e7a1861b5c293a795496cdfec2b251ccf4b0376727f6ce7540fb69f464",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2951,
+          "end": 2981,
+          "sourceText": "خانه / خدمات / تزریقات در منزل"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2991,
+          "end": 3006,
+          "sourceText": "تزریقات در منزل"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3067,
+          "end": 3072,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3084,
+          "end": 3094,
+          "sourceText": "معرفی خدمت"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3102,
+          "end": 3187,
+          "sourceText": "این صفحه نامزد ساختار خدمات است؛ ارائه خدمت، شرایط و محدوده پوشش هنوز تأیید نشده است."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3227,
+          "end": 3246,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0007",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 3261,
+          "end": 3293,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3382,
+          "end": 3404,
+          "sourceText": "محورهای مراقبت در منزل"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3469,
+          "end": 3483,
+          "sourceText": "برنامه مراقبتی"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3491,
+          "end": 3513,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3568,
+          "end": 3581,
+          "sourceText": "هماهنگی خدمات"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3589,
+          "end": 3611,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3666,
+          "end": 3679,
+          "sourceText": "پیگیری نیازها"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3687,
+          "end": 3709,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3776,
+          "end": 3795,
+          "sourceText": "فرآیند دریافت خدمات"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3803,
+          "end": 3865,
+          "sourceText": "درخواست ← بررسی نیازها ← هماهنگی ← شروع خدمت (فرآیند پیشنهادی)"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3919,
+          "end": 3924,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3936,
+          "end": 3948,
+          "sourceText": "درباره بهسان"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3956,
+          "end": 4011,
+          "sourceText": "معرفی تیم و اطلاعات حرفه‌ای پس از تأیید تکمیل خواهد شد."
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 4051,
+          "end": 4070,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0021",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 4085,
+          "end": 4117,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        }
+      ]
+    },
+    {
+      "routePath": "/services/physiotherapy/",
+      "sourcePath": "public/legacy-pages/services/physiotherapy/index.html",
+      "sha256": "155ca0c2ca99eb90fb57539c9740e8850d99961bfb5cb2743d350fb47af56ed4",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2954,
+          "end": 2987,
+          "sourceText": "خانه / خدمات / فیزیوتراپی در منزل"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2997,
+          "end": 3015,
+          "sourceText": "فیزیوتراپی در منزل"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3076,
+          "end": 3081,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3093,
+          "end": 3103,
+          "sourceText": "معرفی خدمت"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3111,
+          "end": 3196,
+          "sourceText": "این صفحه نامزد ساختار خدمات است؛ ارائه خدمت، شرایط و محدوده پوشش هنوز تأیید نشده است."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3236,
+          "end": 3255,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0007",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 3270,
+          "end": 3302,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3391,
+          "end": 3413,
+          "sourceText": "محورهای مراقبت در منزل"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3478,
+          "end": 3492,
+          "sourceText": "برنامه مراقبتی"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3500,
+          "end": 3522,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3577,
+          "end": 3590,
+          "sourceText": "هماهنگی خدمات"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3598,
+          "end": 3620,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3675,
+          "end": 3688,
+          "sourceText": "پیگیری نیازها"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3696,
+          "end": 3718,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3785,
+          "end": 3804,
+          "sourceText": "فرآیند دریافت خدمات"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3812,
+          "end": 3874,
+          "sourceText": "درخواست ← بررسی نیازها ← هماهنگی ← شروع خدمت (فرآیند پیشنهادی)"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3928,
+          "end": 3933,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3945,
+          "end": 3957,
+          "sourceText": "درباره بهسان"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3965,
+          "end": 4020,
+          "sourceText": "معرفی تیم و اطلاعات حرفه‌ای پس از تأیید تکمیل خواهد شد."
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 4060,
+          "end": 4079,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0021",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 4094,
+          "end": 4126,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        }
+      ]
+    },
+    {
+      "routePath": "/services/post-discharge/",
+      "sourcePath": "public/legacy-pages/services/post-discharge/index.html",
+      "sha256": "cb64ae72814f1baf16a15fd746c2200fbd7dd37235a4c6b99a69b5177b92b5f9",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2953,
+          "end": 2986,
+          "sourceText": "خانه / خدمات / مراقبت پس از ترخیص"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2996,
+          "end": 3014,
+          "sourceText": "مراقبت پس از ترخیص"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3075,
+          "end": 3080,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3092,
+          "end": 3102,
+          "sourceText": "معرفی خدمت"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3110,
+          "end": 3195,
+          "sourceText": "این صفحه نامزد ساختار خدمات است؛ ارائه خدمت، شرایط و محدوده پوشش هنوز تأیید نشده است."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3235,
+          "end": 3254,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0007",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 3269,
+          "end": 3301,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3390,
+          "end": 3412,
+          "sourceText": "محورهای مراقبت در منزل"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3477,
+          "end": 3491,
+          "sourceText": "برنامه مراقبتی"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3499,
+          "end": 3521,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3576,
+          "end": 3589,
+          "sourceText": "هماهنگی خدمات"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3597,
+          "end": 3619,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3674,
+          "end": 3687,
+          "sourceText": "پیگیری نیازها"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3695,
+          "end": 3717,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3784,
+          "end": 3803,
+          "sourceText": "فرآیند دریافت خدمات"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3811,
+          "end": 3873,
+          "sourceText": "درخواست ← بررسی نیازها ← هماهنگی ← شروع خدمت (فرآیند پیشنهادی)"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3927,
+          "end": 3932,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3944,
+          "end": 3956,
+          "sourceText": "درباره بهسان"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3964,
+          "end": 4019,
+          "sourceText": "معرفی تیم و اطلاعات حرفه‌ای پس از تأیید تکمیل خواهد شد."
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 4059,
+          "end": 4078,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0021",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 4093,
+          "end": 4125,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        }
+      ]
+    },
+    {
+      "routePath": "/services/wound/",
+      "sourcePath": "public/legacy-pages/services/wound/index.html",
+      "sha256": "f10609adeee47f354e8ff6e61698bb0c5fe3e7848679eb505cbc32d0f2caa1fd",
+      "slots": [
+        {
+          "key": "s0001",
+          "kind": "text",
+          "start": 2946,
+          "end": 2971,
+          "sourceText": "خانه / خدمات / مراقبت زخم"
+        },
+        {
+          "key": "s0002",
+          "kind": "text",
+          "start": 2981,
+          "end": 2991,
+          "sourceText": "مراقبت زخم"
+        },
+        {
+          "key": "s0003",
+          "kind": "text",
+          "start": 3052,
+          "end": 3057,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0004",
+          "kind": "text",
+          "start": 3069,
+          "end": 3079,
+          "sourceText": "معرفی خدمت"
+        },
+        {
+          "key": "s0005",
+          "kind": "text",
+          "start": 3087,
+          "end": 3172,
+          "sourceText": "این صفحه نامزد ساختار خدمات است؛ ارائه خدمت، شرایط و محدوده پوشش هنوز تأیید نشده است."
+        },
+        {
+          "key": "s0006",
+          "kind": "text",
+          "start": 3212,
+          "end": 3231,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0007",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 3246,
+          "end": 3278,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        },
+        {
+          "key": "s0008",
+          "kind": "text",
+          "start": 3367,
+          "end": 3389,
+          "sourceText": "محورهای مراقبت در منزل"
+        },
+        {
+          "key": "s0009",
+          "kind": "text",
+          "start": 3454,
+          "end": 3468,
+          "sourceText": "برنامه مراقبتی"
+        },
+        {
+          "key": "s0010",
+          "kind": "text",
+          "start": 3476,
+          "end": 3498,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0011",
+          "kind": "text",
+          "start": 3553,
+          "end": 3566,
+          "sourceText": "هماهنگی خدمات"
+        },
+        {
+          "key": "s0012",
+          "kind": "text",
+          "start": 3574,
+          "end": 3596,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0013",
+          "kind": "text",
+          "start": 3651,
+          "end": 3664,
+          "sourceText": "پیگیری نیازها"
+        },
+        {
+          "key": "s0014",
+          "kind": "text",
+          "start": 3672,
+          "end": 3694,
+          "sourceText": "جزئیات در انتظار تأیید"
+        },
+        {
+          "key": "s0015",
+          "kind": "text",
+          "start": 3761,
+          "end": 3780,
+          "sourceText": "فرآیند دریافت خدمات"
+        },
+        {
+          "key": "s0016",
+          "kind": "text",
+          "start": 3788,
+          "end": 3850,
+          "sourceText": "درخواست ← بررسی نیازها ← هماهنگی ← شروع خدمت (فرآیند پیشنهادی)"
+        },
+        {
+          "key": "s0017",
+          "kind": "text",
+          "start": 3904,
+          "end": 3909,
+          "sourceText": "بهسان"
+        },
+        {
+          "key": "s0018",
+          "kind": "text",
+          "start": 3921,
+          "end": 3933,
+          "sourceText": "درباره بهسان"
+        },
+        {
+          "key": "s0019",
+          "kind": "text",
+          "start": 3941,
+          "end": 3996,
+          "sourceText": "معرفی تیم و اطلاعات حرفه‌ای پس از تأیید تکمیل خواهد شد."
+        },
+        {
+          "key": "s0020",
+          "kind": "text",
+          "start": 4036,
+          "end": 4055,
+          "sourceText": "مشاهدهٔ خدمات نمونه"
+        },
+        {
+          "key": "s0021",
+          "kind": "attribute",
+          "attribute": "alt",
+          "start": 4070,
+          "end": 4102,
+          "sourceText": "تصویر نمونه مراقبت در منزل"
+        }
+      ]
+    }
+  ]
+}
